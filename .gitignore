@@ -1,0 +1,27 @@
+# IDE files
+
+# See: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839-How-to-manage-projects-under-Version-Control-Systems
+# for additional context.
+#
+# Don't simplify these base rules to '.idea/' without the asterisks, as per git
+# documentation (https://git-scm.com/docs/gitignore#_pattern_format):
+#
+#    It is not possible to re-include a file if a parent directory of
+#    that file is excluded.
+#
+.idea/**/*
+!.idea/externalDependencies.xml
+
+.vscode/**/*
+!.vscode/extensions.json
+
+# OS files
+.DS_Store
+
+# Ignore all .env files
+*.env
+*.env.*
+*.envrc
+*.envrc.*
+# But allow one example to be committed
+!.env.example

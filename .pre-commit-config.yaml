@@ -1,0 +1,7 @@
+repos:
+- repo: https://github.com/cycodehq-public/cycode-cli
+  rev: v3.8.0
+  hooks:
+  - id: cycode
+    stages:
+    - pre-commit

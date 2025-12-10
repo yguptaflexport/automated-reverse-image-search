@@ -1,0 +1,59 @@
+{
+  "image_url": "https://sturdey.com/cdn/shop/files/Volley_Solo.gif?v=1763337774",
+  "top_k": 3,
+  "comparison_summary": {
+    "top_matches": [
+      {
+        "aria_label": "Pastel Helium Balloons Store in Bangalore | Book My Balloons",
+        "img_src": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyJHE19LMuQd8lyCiK9K0uLG_Wm3iwcDl3_wXvpohpgLly08wW",
+        "alt": "",
+        "tile_link": "https://www.bookmyballoons.in/product/pastel-helium-balloons-store-pickup/",
+        "vhid": "",
+        "details": {
+          "heading": "Sturdey Reaction Ball for Senior Balance Training – Sturdey ...",
+          "text": "sturdey.com Sturdey Reaction Ball for Senior Balance Training – Sturdey ...",
+          "links": [
+            "https://sturdey.com/products/sturdey-reaction-ball-for-seniors"
+          ]
+        },
+        "download_url_used": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyJHE19LMuQd8lyCiK9K0uLG_Wm3iwcDl3_wXvpohpgLly08wW",
+        "hash_distance": 24,
+        "similarity_score": 62.5
+      },
+      {
+        "aria_label": "Flipkart.com | Flyelle Solid Red & Black Birthday balloons ...",
+        "img_src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGuwmhsrEzqGzCYV-z1jPJ2QXhbAj6l2-SNGMXTsnCxQPYHIsy",
+        "alt": "",
+        "tile_link": "https://www.flipkart.com/flyelle-solid-red-black-birthday-balloons-decoration-pack-gorgeous-balloon/p/itm27191b67e2ed0",
+        "vhid": "",
+        "details": {
+          "heading": "Flipkart.com | Bash N Splash Solid Premium Quality Brown ...",
+          "text": "Flipkart Flipkart.com | Bash N Splash Solid Premium Quality Brown ... 4.4",
+          "links": [
+            "https://www.flipkart.com/bash-n-splash-solid-premium-quality-brown-retro-coffee-color-balloon-baby-shower-pack-50/p/itmdb8b077cd69b2"
+          ]
+        },
+        "download_url_used": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGuwmhsrEzqGzCYV-z1jPJ2QXhbAj6l2-SNGMXTsnCxQPYHIsy",
+        "hash_distance": 26,
+        "similarity_score": 59.38
+      },
+      {
+        "aria_label": "Flipkart.com | FLICK IN Solid Number 2 Foil Balloon 32 Inch ...",
+        "img_src": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFYHjIuPzRyTDHdfEGiqg3mAEXXR--coETcer5Vr1KHFSRFXr-",
+        "alt": "",
+        "tile_link": "https://www.flipkart.com/flick-solid-number-2-foil-balloon-32-inch-rainbow-0-9-balloons/p/itm2740f1f69bf2c",
+        "vhid": "",
+        "details": {
+          "heading": "Fun Volleyball - Sturdy Sports",
+          "text": "sturdysports.in Fun Volleyball - Sturdy Sports",
+          "links": [
+            "https://www.sturdysports.in/product/fun-volleyball/"
+          ]
+        },
+        "download_url_used": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFYHjIuPzRyTDHdfEGiqg3mAEXXR--coETcer5Vr1KHFSRFXr-",
+        "hash_distance": 26,
+        "similarity_score": 59.38
+      }
+    ]
+  }
+}
